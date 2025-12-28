@@ -1,0 +1,38 @@
+[
+{
+  "directory": "/home/oem/Desktop/ORB_VO/build",
+  "command": "/usr/bin/c++  -I/home/oem/Desktop/ORB_VO/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/orb_vo.dir/src/Frame.cpp.o -c /home/oem/Desktop/ORB_VO/src/Frame.cpp",
+  "file": "/home/oem/Desktop/ORB_VO/src/Frame.cpp",
+  "output": "CMakeFiles/orb_vo.dir/src/Frame.cpp.o"
+},
+{
+  "directory": "/home/oem/Desktop/ORB_VO/build",
+  "command": "/usr/bin/c++  -I/home/oem/Desktop/ORB_VO/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/orb_vo.dir/src/Optimizer.cpp.o -c /home/oem/Desktop/ORB_VO/src/Optimizer.cpp",
+  "file": "/home/oem/Desktop/ORB_VO/src/Optimizer.cpp",
+  "output": "CMakeFiles/orb_vo.dir/src/Optimizer.cpp.o"
+},
+{
+  "directory": "/home/oem/Desktop/ORB_VO/build",
+  "command": "/usr/bin/c++  -I/home/oem/Desktop/ORB_VO/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/orb_vo.dir/src/System.cpp.o -c /home/oem/Desktop/ORB_VO/src/System.cpp",
+  "file": "/home/oem/Desktop/ORB_VO/src/System.cpp",
+  "output": "CMakeFiles/orb_vo.dir/src/System.cpp.o"
+},
+{
+  "directory": "/home/oem/Desktop/ORB_VO/build",
+  "command": "/usr/bin/c++  -I/home/oem/Desktop/ORB_VO/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/orb_vo.dir/src/Tracking.cpp.o -c /home/oem/Desktop/ORB_VO/src/Tracking.cpp",
+  "file": "/home/oem/Desktop/ORB_VO/src/Tracking.cpp",
+  "output": "CMakeFiles/orb_vo.dir/src/Tracking.cpp.o"
+},
+{
+  "directory": "/home/oem/Desktop/ORB_VO/build",
+  "command": "/usr/bin/c++  -I/home/oem/Desktop/ORB_VO/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/orb_vo.dir/src/Visualizer.cpp.o -c /home/oem/Desktop/ORB_VO/src/Visualizer.cpp",
+  "file": "/home/oem/Desktop/ORB_VO/src/Visualizer.cpp",
+  "output": "CMakeFiles/orb_vo.dir/src/Visualizer.cpp.o"
+},
+{
+  "directory": "/home/oem/Desktop/ORB_VO/build",
+  "command": "/usr/bin/c++  -I/home/oem/Desktop/ORB_VO/include -isystem /usr/local/include/opencv4 -isystem /usr/include/eigen3 -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles/run_stereo_kitti.dir/examples/run_stereo_kitti.cpp.o -c /home/oem/Desktop/ORB_VO/examples/run_stereo_kitti.cpp",
+  "file": "/home/oem/Desktop/ORB_VO/examples/run_stereo_kitti.cpp",
+  "output": "CMakeFiles/run_stereo_kitti.dir/examples/run_stereo_kitti.cpp.o"
+}
+]

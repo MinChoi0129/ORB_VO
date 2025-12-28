@@ -1,0 +1,12 @@
+%YAML:1.0
+
+# KITTI Sequence 00 Camera Parameters
+# Reference: KITTI Dataset calibration files
+
+Camera.fx: 718.856
+Camera.fy: 718.856
+Camera.cx: 607.1928
+Camera.cy: 185.2157
+
+# Baseline in meters (distance between left and right cameras)
+Camera.baseline: 0.5371

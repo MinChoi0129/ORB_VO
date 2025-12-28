@@ -1,0 +1,2 @@
+/usr/bin/ar qc liborb_vo.a CMakeFiles/orb_vo.dir/src/Frame.cpp.o CMakeFiles/orb_vo.dir/src/Optimizer.cpp.o CMakeFiles/orb_vo.dir/src/System.cpp.o CMakeFiles/orb_vo.dir/src/Tracking.cpp.o CMakeFiles/orb_vo.dir/src/Visualizer.cpp.o
+/usr/bin/ranlib liborb_vo.a
